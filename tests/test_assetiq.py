@@ -55,5 +55,15 @@ class Api(unittest.TestCase):
         self.assertEqual(self.req("/api/assets/status",{"asset_id":d["id"],"status":"In service"},ck)[0],409)
         s,d,_=self.req("/api/stats"); self.assertEqual(s,200); self.assertNotIn("Sam",json.dumps(d))
         self.assertTrue(self.req("/api/health")[1]["ok"])
+    def raw(self,path):
+        with urllib.request.urlopen(f"http://127.0.0.1:{self.port}{path}") as x:
+            return x.status,x.headers.get_content_type(),x.read().decode()
+    def test_privacy_page_linked(self):
+        s,ct,body=self.raw("/privacy")
+        self.assertEqual(s,200); self.assertEqual(ct,"text/html")
+        self.assertIn("What we store",body); self.assertIn("not sold",body)
+        self.assertIn("© 2026 Faris Ali Javed",body)
+        self.assertEqual(self.raw("/privacy-policy")[0],200)
+        self.assertIn('href="/privacy"',self.raw("/")[2])  # linked from homepage/signup
 
 if __name__=="__main__": unittest.main()

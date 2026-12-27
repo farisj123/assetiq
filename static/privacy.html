@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy — AssetIQ | Faris Ali Javed</title>
+<link rel="stylesheet" href="/styles.css"><link rel="manifest" href="/manifest.webmanifest"></head>
+<body>
+<header><a class="logo" href="/">💻 AssetIQ</a>
+<nav><a href="/#add">Add asset</a><a href="/#queue">Inventory</a><a href="/#chat">Chatbot</a><a href="/privacy">Privacy</a></nav>
+<div id="authbox"><a href="/signin">Sign in</a> <a class="btn" href="/signup">Sign up</a></div></header>
+<main>
+<section class="hero"><h1>Privacy</h1>
+<p>AssetIQ is an original IT asset-inventory project by Faris Ali Javed. This page explains,
+in plain language, what the app stores and how it protects it.</p></section>
+<section class="card"><h2>What we store</h2>
+<ul>
+<li>Account details you enter: your name and email address. Your password is never stored
+in plain text — only a PBKDF2 hash is kept, and password-reset codes are hashed too.</li>
+<li>Assets you add: tag, type, model, assignee name/reference, location, purchase date,
+warranty, condition, encryption and patching status, plus the risk score AssetIQ calculates.</li>
+<li>Notifications for your account and an audit trail of asset actions. The audit trail is
+visible to IT admin/agent accounts only.</li>
+</ul>
+<p>Please use asset tags and first names or references only. Never enter passwords, PINs,
+reset codes, serial-key secrets or identity documents into AssetIQ — the chatbot will never
+ask for them.</p></section>
+<section class="card"><h2>Who can see your data</h2>
+<ul>
+<li>Your assets are visible only to you and to IT admin/agent accounts. Other signed-in
+users cannot see or change them.</li>
+<li>Public statistics are aggregate counts only — no names, tags or locations are shown.</li>
+<li>Your data is not sold and is not used for advertising.</li>
+</ul></section>
+<section class="card"><h2>Cookies and email</h2>
+<ul>
+<li>One essential session cookie keeps you signed in. It is HttpOnly and SameSite; there are
+no tracking or advertising cookies.</li>
+<li>Email updates (for example, an asset-added confirmation or a password-reset code) are sent
+only to the email address you registered with, via the Brevo email service. Demo accounts
+never receive email.</li>
+</ul></section>
+<section class="card"><h2>Security and retention</h2>
+<ul>
+<li>Passwords are PBKDF2-hashed, reset codes expire after 15 minutes, and the app sends
+security headers including a content-security policy.</li>
+<li>AssetIQ runs on a free hosting plan with an SQLite database, so stored data can reset
+when the service restarts or is redeployed. Do not rely on it as your only record.</li>
+<li>Demo accounts and demo data are labelled as such; do not enter real personal data into
+a demo account.</li>
+</ul></section>
+<section class="card"><h2>Your choices</h2>
+<p>You can ask for your account and asset data to be corrected or deleted by contacting the
+project owner through the GitHub repository:
+<a href="https://github.com/farisj123/assetiq">github.com/farisj123/assetiq</a>.</p>
+<p><a href="/">← Back to AssetIQ</a></p></section>
+</main>
+<footer>© 2026 Faris Ali Javed. All rights reserved. AssetIQ is an original project; demo data is labelled.
+<a href="/privacy">Privacy</a></footer>
+</body></html>

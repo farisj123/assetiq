@@ -14,7 +14,7 @@ from urllib.parse import urlparse
 from asset_engine import assess, chat_answer
 from datetime import date
 
-ROOT = Path(__file__).parent
+ROOT = Path(__file__).resolve().parent
 DB = os.environ.get("DATABASE_PATH", str(ROOT / "assetiq.db"))
 ADMIN = {e.strip().lower() for e in os.environ.get("ADMIN_EMAILS", "").split(",") if e.strip()}
 EMAIL_RE = re.compile(r"[^@\s]+@[^@\s]+\.[^@\s]+$")
@@ -203,6 +203,8 @@ class H(BaseHTTPRequestHandler):
                 "SELECT * FROM notes WHERE user_id=? ORDER BY id DESC LIMIT 20", (u["id"],))]})
         if p in ("/", "/signup", "/signin", "/forgot"):
             p = "/index.html"
+        if p in ("/privacy", "/privacy-policy"):
+            p = "/privacy.html"
         f = ROOT / "static" / p.lstrip("/")
         if f.is_file() and ROOT in f.resolve().parents:
             b = f.read_bytes()

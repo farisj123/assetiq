@@ -2,6 +2,7 @@
 - [x] Engine: warranty/lifecycle/risk, chatbot privacy guard
 - [x] Auth: signup/signin/forgot, already-registered, empty validation
 - [x] Privacy: own-assets only, other user blocked, audit admin-only, aggregate stats
+- [x] Privacy page `/privacy` linked from nav/sign-up/footer, tested
 - [x] Duplicate tag guard, retired-status guard
 - [x] Tests 4/4 pass, JS syntax OK, local smoke health/stats/homepage
 - [ ] GitHub repo + push (approval card)

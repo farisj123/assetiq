@@ -14,4 +14,5 @@ label{display:block;margin:.6rem 0}input,select{width:100%;padding:.65rem;border
 .done{text-decoration:line-through;opacity:.75}.risk{color:#fca5a5}.ok{color:#86efac}
 #chatlog div{margin:.5rem 0;padding:.6rem;border-radius:12px;background:#101b31}
 footer{max-width:980px;margin:auto;padding:1rem;color:#b9c6e4}
+main a,footer a{color:#93c5fd}
 @media(max-width:640px){.hero h1{font-size:1.8rem}header{position:static}nav{order:3;width:100%}}

@@ -15,6 +15,8 @@ asks for passwords.
 - Duplicate asset-tag guard; assets visible only to creator or IT admin/agent
 - Notifications, admin-only audit trail, aggregate-only public stats
 - Brevo email updates to the registered creator (demo addresses skipped)
+- Privacy page at `/privacy` (linked from nav, sign-up and footer): what is
+  stored, who can see it, cookies, email, retention
 - Privacy/security: PBKDF2 passwords, hashed reset codes, HttpOnly SameSite
   cookies, CSP/security headers, no personal data or secrets in code
 
