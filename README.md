@@ -1,5 +1,7 @@
 # AssetIQ — IT Asset Inventory, Warranty & Lifecycle
 
+<p><img src="static/logo.svg" alt="AssetIQ logo" width="96" height="96"></p>
+
 © 2026 Faris Ali Javed. All rights reserved.
 
 AssetIQ tracks company IT assets (tag, type, model, owner, location), calculates
